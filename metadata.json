@@ -1,0 +1,8 @@
+{
+  "name": "The Professor",
+  "description": "English Language study platform for Egyptian Thanaweya Amma and Baccalaureate students by Mr. Safwat Mohamed Qutb.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
